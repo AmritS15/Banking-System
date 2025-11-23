@@ -1,0 +1,20 @@
+
+# Eclipse
+
+.classpath
+.project
+.settings/
+
+# Build directories
+
+bin/
+target/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+*.log
+
+*.bak
